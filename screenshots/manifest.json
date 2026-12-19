@@ -1,0 +1,869 @@
+{
+  "generatedBy": "apptivegrid-web-next/integration/docs-screenshots",
+  "shots": [
+    {
+      "name": "ansicht-teilen",
+      "doc": "ansichten/ansicht-teilen",
+      "caption": "Der Dialog zum Teilen einer Ansicht",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/ansicht-teilen/ansicht-teilen.webp",
+      "file": "de/ansichten/ansicht-teilen/ansicht-teilen.webp"
+    },
+    {
+      "name": "filter",
+      "doc": "ansichten/filtern-sortieren-gruppieren",
+      "caption": "Der Filter mit einer Bedingung auf dem Status",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/filtern-sortieren-gruppieren/filter.webp",
+      "file": "de/ansichten/filtern-sortieren-gruppieren/filter.webp"
+    },
+    {
+      "name": "gruppiert",
+      "doc": "ansichten/filtern-sortieren-gruppieren",
+      "caption": "Die Tabelle, gruppiert nach Status",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/filtern-sortieren-gruppieren/gruppiert.webp",
+      "file": "de/ansichten/filtern-sortieren-gruppieren/gruppiert.webp"
+    },
+    {
+      "name": "galerie",
+      "doc": "ansichten/galerie",
+      "caption": "Die Räume als Karten in der Galerie",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/galerie/galerie.webp",
+      "file": "de/ansichten/galerie/galerie.webp"
+    },
+    {
+      "name": "kalender",
+      "doc": "ansichten/kalender",
+      "caption": "Die Buchungen im Kalender",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/kalender/kalender.webp",
+      "file": "de/ansichten/kalender/kalender.webp"
+    },
+    {
+      "name": "kanban",
+      "doc": "ansichten/kanban",
+      "caption": "Die Anmeldungen als Kanban, gruppiert nach Status",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/kanban/kanban.webp",
+      "file": "de/ansichten/kanban/kanban.webp"
+    },
+    {
+      "name": "karte",
+      "doc": "ansichten/karte",
+      "caption": "Die Räume auf der Karte",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/karte/karte.webp",
+      "file": "de/ansichten/karte/karte.webp"
+    },
+    {
+      "name": "liste",
+      "doc": "ansichten/liste",
+      "caption": "Die Anmeldungen als Liste",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/liste/liste.webp",
+      "file": "de/ansichten/liste/liste.webp"
+    },
+    {
+      "name": "felder-menue",
+      "doc": "ansichten/spalten-verwalten",
+      "caption": "Das Menü Felder zum Ein- und Ausblenden von Spalten",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/spalten-verwalten/felder-menue.webp",
+      "file": "de/ansichten/spalten-verwalten/felder-menue.webp"
+    },
+    {
+      "name": "zeitleiste",
+      "doc": "ansichten/timeline",
+      "caption": "Die Buchungen auf der Zeitleiste",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/timeline/zeitleiste.webp",
+      "file": "de/ansichten/timeline/zeitleiste.webp"
+    },
+    {
+      "name": "ansicht-hinzufuegen",
+      "doc": "ansichten/was-ist-eine-ansicht",
+      "caption": "Das Menü zum Hinzufügen einer Ansicht mit allen Ansichtstypen",
+      "locale": "de",
+      "src": "/screenshots/de/ansichten/was-ist-eine-ansicht/ansicht-hinzufuegen.webp",
+      "file": "de/ansichten/was-ist-eine-ansicht/ansicht-hinzufuegen.webp"
+    },
+    {
+      "name": "ausdruckseditor",
+      "doc": "apptivescript/editor",
+      "caption": "Der Ausdruckseditor mit Vorschlägen",
+      "locale": "de",
+      "src": "/screenshots/de/apptivescript/editor/ausdruckseditor.webp",
+      "file": "de/apptivescript/editor/ausdruckseditor.webp"
+    },
+    {
+      "name": "grid-bereich",
+      "doc": "erste-schritte/oberflaeche",
+      "caption": "Der Grid-Bereich: Seitenleiste, Werkzeugleiste und Tabelle",
+      "locale": "de",
+      "src": "/screenshots/de/erste-schritte/oberflaeche/grid-bereich.webp",
+      "file": "de/erste-schritte/oberflaeche/grid-bereich.webp"
+    },
+    {
+      "name": "grid-werkzeugleiste",
+      "doc": "erste-schritte/oberflaeche",
+      "caption": "Die Werkzeugleiste über der Tabelle",
+      "locale": "de",
+      "src": "/screenshots/de/erste-schritte/oberflaeche/grid-werkzeugleiste.webp",
+      "file": "de/erste-schritte/oberflaeche/grid-werkzeugleiste.webp"
+    },
+    {
+      "name": "space-navigation",
+      "doc": "erste-schritte/oberflaeche",
+      "caption": "Die Seitenleiste innerhalb eines Space",
+      "locale": "de",
+      "src": "/screenshots/de/erste-schritte/oberflaeche/space-navigation.webp",
+      "file": "de/erste-schritte/oberflaeche/space-navigation.webp"
+    },
+    {
+      "name": "schritt-1-space-anlegen",
+      "doc": "erste-schritte/schnellstart",
+      "caption": "Schritt 1: Der Dialog zum Anlegen eines Space",
+      "locale": "de",
+      "src": "/screenshots/de/erste-schritte/schnellstart/schritt-1-space-anlegen.webp",
+      "file": "de/erste-schritte/schnellstart/schritt-1-space-anlegen.webp"
+    },
+    {
+      "name": "schritt-2-grid-mit-feldern",
+      "doc": "erste-schritte/schnellstart",
+      "caption": "Das Grid Anmeldungen mit den Feldern Name, E-Mail, Personen und Status",
+      "locale": "de",
+      "src": "/screenshots/de/erste-schritte/schnellstart/schritt-2-grid-mit-feldern.webp",
+      "file": "de/erste-schritte/schnellstart/schritt-2-grid-mit-feldern.webp"
+    },
+    {
+      "name": "schritt-2-spaltentyp-waehlen",
+      "doc": "erste-schritte/schnellstart",
+      "caption": "Schritt 2: Die Auswahl des Spaltentyps beim Anlegen eines Feldes",
+      "locale": "de",
+      "src": "/screenshots/de/erste-schritte/schnellstart/schritt-2-spaltentyp-waehlen.webp",
+      "file": "de/erste-schritte/schnellstart/schritt-2-spaltentyp-waehlen.webp"
+    },
+    {
+      "name": "ueberblick",
+      "doc": "erste-schritte/was-ist-apptivegrid",
+      "caption": "Die Übersicht eines Space mit seinen Grids, Seiten und Flows",
+      "locale": "de",
+      "src": "/screenshots/de/erste-schritte/was-ist-apptivegrid/ueberblick.webp",
+      "file": "de/erste-schritte/was-ist-apptivegrid/ueberblick.webp"
+    },
+    {
+      "name": "aktionen-auswahl",
+      "doc": "flows/aktionen",
+      "caption": "Die Aktionen in der Schrittauswahl",
+      "locale": "de",
+      "src": "/screenshots/de/flows/aktionen/aktionen-auswahl.webp",
+      "file": "de/flows/aktionen/aktionen-auswahl.webp"
+    },
+    {
+      "name": "durchlaeufe",
+      "doc": "flows/durchlaufhistorie",
+      "caption": "Die Durchlaufhistorie eines Flows",
+      "locale": "de",
+      "src": "/screenshots/de/flows/durchlaufhistorie/durchlaeufe.webp",
+      "file": "de/flows/durchlaufhistorie/durchlaeufe.webp"
+    },
+    {
+      "name": "erster-flow",
+      "doc": "flows/ersten-flow-bauen",
+      "caption": "Der fertige Flow, der eine Anmeldung bestätigt",
+      "locale": "de",
+      "src": "/screenshots/de/flows/ersten-flow-bauen/erster-flow.webp",
+      "file": "de/flows/ersten-flow-bauen/erster-flow.webp"
+    },
+    {
+      "name": "verzweigung",
+      "doc": "flows/router-und-parallel",
+      "caption": "Ein Flow mit einer Verzweigung auf der Zeichenfläche",
+      "locale": "de",
+      "src": "/screenshots/de/flows/router-und-parallel/verzweigung.webp",
+      "file": "de/flows/router-und-parallel/verzweigung.webp"
+    },
+    {
+      "name": "testlauf",
+      "doc": "flows/testen",
+      "caption": "Ein Testlauf mit den Ergebnissen der Schritte",
+      "locale": "de",
+      "src": "/screenshots/de/flows/testen/testlauf.webp",
+      "file": "de/flows/testen/testlauf.webp"
+    },
+    {
+      "name": "ausloeser-waehlen",
+      "doc": "flows/trigger",
+      "caption": "Die Auswahl des Auslösers eines Flows",
+      "locale": "de",
+      "src": "/screenshots/de/flows/trigger/ausloeser-waehlen.webp",
+      "file": "de/flows/trigger/ausloeser-waehlen.webp"
+    },
+    {
+      "name": "flow-editor",
+      "doc": "flows/was-ist-ein-flow",
+      "caption": "Ein Flow im Editor mit Auslöser und Schritten",
+      "locale": "de",
+      "src": "/screenshots/de/flows/was-ist-ein-flow/flow-editor.webp",
+      "file": "de/flows/was-ist-ein-flow/flow-editor.webp"
+    },
+    {
+      "name": "erfolgsseite",
+      "doc": "formulare/erfolgsseite",
+      "caption": "Die Bestätigung nach dem Absenden, wie Ausfüllende sie sehen",
+      "locale": "de",
+      "src": "/screenshots/de/formulare/erfolgsseite/erfolgsseite.webp",
+      "file": "de/formulare/erfolgsseite/erfolgsseite.webp"
+    },
+    {
+      "name": "feld-einstellungen",
+      "doc": "formulare/felder-konfigurieren",
+      "caption": "Die Einstellungen eines Feldes neben der Vorschau",
+      "locale": "de",
+      "src": "/screenshots/de/formulare/felder-konfigurieren/feld-einstellungen.webp",
+      "file": "de/formulare/felder-konfigurieren/feld-einstellungen.webp"
+    },
+    {
+      "name": "formular-editor",
+      "doc": "formulare/formular-erstellen",
+      "caption": "Der Formular-Editor mit den Feldern der Anmeldung",
+      "locale": "de",
+      "src": "/screenshots/de/formulare/formular-erstellen/formular-editor.webp",
+      "file": "de/formulare/formular-erstellen/formular-editor.webp"
+    },
+    {
+      "name": "formular-vorschau",
+      "doc": "formulare/formular-erstellen",
+      "caption": "Das fertige Anmeldeformular, wie Teilnehmende es sehen",
+      "locale": "de",
+      "src": "/screenshots/de/formulare/formular-erstellen/formular-vorschau.webp",
+      "file": "de/formulare/formular-erstellen/formular-vorschau.webp"
+    },
+    {
+      "name": "formular-teilen",
+      "doc": "formulare/formular-teilen",
+      "caption": "Der Dialog zum Teilen eines Formulars",
+      "locale": "de",
+      "src": "/screenshots/de/formulare/formular-teilen/formular-teilen.webp",
+      "file": "de/formulare/formular-teilen/formular-teilen.webp"
+    },
+    {
+      "name": "gestaltung",
+      "doc": "formulare/gestaltung",
+      "caption": "Der Reiter Einstellungen mit Farben, daneben die Vorschau",
+      "locale": "de",
+      "src": "/screenshots/de/formulare/gestaltung/gestaltung.webp",
+      "file": "de/formulare/gestaltung/gestaltung.webp"
+    },
+    {
+      "name": "formularseiten",
+      "doc": "formulare/mehrseitige-formulare",
+      "caption": "Ein Formular mit zwei Formularseiten",
+      "locale": "de",
+      "src": "/screenshots/de/formulare/mehrseitige-formulare/formularseiten.webp",
+      "file": "de/formulare/mehrseitige-formulare/formularseiten.webp"
+    },
+    {
+      "name": "berechnetes-feld",
+      "doc": "grids/berechnete-felder",
+      "caption": "Ein berechnetes Feld mit seinem Ausdruck",
+      "locale": "de",
+      "src": "/screenshots/de/grids/berechnete-felder/berechnetes-feld.webp",
+      "file": "de/grids/berechnete-felder/berechnetes-feld.webp"
+    },
+    {
+      "name": "import-zuordnung",
+      "doc": "grids/csv-import",
+      "caption": "Die Zuordnung der Spalten beim CSV-Import",
+      "locale": "de",
+      "src": "/screenshots/de/grids/csv-import/import-zuordnung.webp",
+      "file": "de/grids/csv-import/import-zuordnung.webp"
+    },
+    {
+      "name": "eintrag-oeffnen",
+      "doc": "grids/eintraege",
+      "caption": "Ein geöffneter Eintrag mit allen Feldern",
+      "locale": "de",
+      "src": "/screenshots/de/grids/eintraege/eintrag-oeffnen.webp",
+      "file": "de/grids/eintraege/eintrag-oeffnen.webp"
+    },
+    {
+      "name": "feld-bearbeiten",
+      "doc": "grids/felder",
+      "caption": "Der Dialog zum Bearbeiten eines Feldes",
+      "locale": "de",
+      "src": "/screenshots/de/grids/felder/feld-bearbeiten.webp",
+      "file": "de/grids/felder/feld-bearbeiten.webp"
+    },
+    {
+      "name": "grid-anlegen",
+      "doc": "grids/grid-anlegen",
+      "caption": "Der Dialog zum Anlegen eines Grids",
+      "locale": "de",
+      "src": "/screenshots/de/grids/grid-anlegen/grid-anlegen.webp",
+      "file": "de/grids/grid-anlegen/grid-anlegen.webp"
+    },
+    {
+      "name": "verknuepfung-waehlen",
+      "doc": "grids/verknuepfungen",
+      "caption": "Die Auswahl eines verknüpften Eintrags",
+      "locale": "de",
+      "src": "/screenshots/de/grids/verknuepfungen/verknuepfung-waehlen.webp",
+      "file": "de/grids/verknuepfungen/verknuepfung-waehlen.webp"
+    },
+    {
+      "name": "verlauf",
+      "doc": "grids/versionsverlauf",
+      "caption": "Der Verlauf eines Eintrags mit seinen Änderungen",
+      "locale": "de",
+      "src": "/screenshots/de/grids/versionsverlauf/verlauf.webp",
+      "file": "de/grids/versionsverlauf/verlauf.webp"
+    },
+    {
+      "name": "zugangsdaten",
+      "doc": "integrationen/api-zugangsdaten",
+      "caption": "Die API-Zugangsdaten im Profil",
+      "locale": "de",
+      "src": "/screenshots/de/integrationen/api-zugangsdaten/zugangsdaten.webp",
+      "file": "de/integrationen/api-zugangsdaten/zugangsdaten.webp"
+    },
+    {
+      "name": "webhooks",
+      "doc": "integrationen/webhooks",
+      "caption": "Einen Webhook für ein Grid anlegen",
+      "locale": "de",
+      "src": "/screenshots/de/integrationen/webhooks/webhooks.webp",
+      "file": "de/integrationen/webhooks/webhooks.webp"
+    },
+    {
+      "name": "auswertung",
+      "doc": "seiten/auswertungen",
+      "caption": "Eine Seite mit Kennzahlen und einem Diagramm",
+      "locale": "de",
+      "src": "/screenshots/de/seiten/auswertungen/auswertung.webp",
+      "file": "de/seiten/auswertungen/auswertung.webp"
+    },
+    {
+      "name": "eingaben",
+      "doc": "seiten/eingabebloecke",
+      "caption": "Eine Seite mit Eingabeblöcken",
+      "locale": "de",
+      "src": "/screenshots/de/seiten/eingabebloecke/eingaben.webp",
+      "file": "de/seiten/eingabebloecke/eingaben.webp"
+    },
+    {
+      "name": "spalten",
+      "doc": "seiten/layout-bloecke",
+      "caption": "Zähler, Summenkarte und Diagramm nebeneinander in einem Spalten-Layout",
+      "locale": "de",
+      "src": "/screenshots/de/seiten/layout-bloecke/spalten.webp",
+      "file": "de/seiten/layout-bloecke/spalten.webp"
+    },
+    {
+      "name": "veroeffentlichen",
+      "doc": "seiten/portal-veroeffentlichen",
+      "caption": "Der Dialog zum Veröffentlichen eines Portals",
+      "locale": "de",
+      "src": "/screenshots/de/seiten/portal-veroeffentlichen/veroeffentlichen.webp",
+      "file": "de/seiten/portal-veroeffentlichen/veroeffentlichen.webp"
+    },
+    {
+      "name": "seiten-editor",
+      "doc": "seiten/seite-erstellen",
+      "caption": "Der Seiten-Editor mit der Blockauswahl",
+      "locale": "de",
+      "src": "/screenshots/de/seiten/seite-erstellen/seiten-editor.webp",
+      "file": "de/seiten/seite-erstellen/seiten-editor.webp"
+    },
+    {
+      "name": "bedingung",
+      "doc": "seiten/sichtbarkeit",
+      "caption": "Die Bedingung für die Sichtbarkeit eines Blocks",
+      "locale": "de",
+      "src": "/screenshots/de/seiten/sichtbarkeit/bedingung.webp",
+      "file": "de/seiten/sichtbarkeit/bedingung.webp"
+    },
+    {
+      "name": "beispielseite",
+      "doc": "seiten/was-sind-seiten",
+      "caption": "Eine Seite mit Text, Kennzahl und eingebetteter Ansicht",
+      "locale": "de",
+      "src": "/screenshots/de/seiten/was-sind-seiten/beispielseite.webp",
+      "file": "de/seiten/was-sind-seiten/beispielseite.webp"
+    },
+    {
+      "name": "space-einstellungen",
+      "doc": "spaces/einstellungen",
+      "caption": "Die Einstellungen eines Space",
+      "locale": "de",
+      "src": "/screenshots/de/spaces/einstellungen/space-einstellungen.webp",
+      "file": "de/spaces/einstellungen/space-einstellungen.webp"
+    },
+    {
+      "name": "space-anlegen",
+      "doc": "spaces/space-anlegen",
+      "caption": "Der Dialog Neuer Space mit seinen Wegen",
+      "locale": "de",
+      "src": "/screenshots/de/spaces/space-anlegen/space-anlegen.webp",
+      "file": "de/spaces/space-anlegen/space-anlegen.webp"
+    },
+    {
+      "name": "symbol-waehlen",
+      "doc": "spaces/symbol-und-farbe",
+      "caption": "Die Auswahl von Symbol und Farbe",
+      "locale": "de",
+      "src": "/screenshots/de/spaces/symbol-und-farbe/symbol-waehlen.webp",
+      "file": "de/spaces/symbol-und-farbe/symbol-waehlen.webp"
+    },
+    {
+      "name": "einladen",
+      "doc": "zusammenarbeit/personen-einladen",
+      "caption": "Personen in einen Space einladen",
+      "locale": "de",
+      "src": "/screenshots/de/zusammenarbeit/personen-einladen/einladen.webp",
+      "file": "de/zusammenarbeit/personen-einladen/einladen.webp"
+    },
+    {
+      "name": "zugriff",
+      "doc": "zusammenarbeit/zugriff-beschraenken",
+      "caption": "Der Dialog Zugriff eines Links mit seinen Optionen",
+      "locale": "de",
+      "src": "/screenshots/de/zusammenarbeit/zugriff-beschraenken/zugriff.webp",
+      "file": "de/zusammenarbeit/zugriff-beschraenken/zugriff.webp"
+    },
+    {
+      "name": "ansicht-teilen",
+      "doc": "ansichten/ansicht-teilen",
+      "caption": "Der Dialog zum Teilen einer Ansicht",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/ansicht-teilen/ansicht-teilen.webp",
+      "file": "en/ansichten/ansicht-teilen/ansicht-teilen.webp"
+    },
+    {
+      "name": "filter",
+      "doc": "ansichten/filtern-sortieren-gruppieren",
+      "caption": "Der Filter mit einer Bedingung auf dem Status",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/filtern-sortieren-gruppieren/filter.webp",
+      "file": "en/ansichten/filtern-sortieren-gruppieren/filter.webp"
+    },
+    {
+      "name": "gruppiert",
+      "doc": "ansichten/filtern-sortieren-gruppieren",
+      "caption": "Die Tabelle, gruppiert nach Status",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/filtern-sortieren-gruppieren/gruppiert.webp",
+      "file": "en/ansichten/filtern-sortieren-gruppieren/gruppiert.webp"
+    },
+    {
+      "name": "galerie",
+      "doc": "ansichten/galerie",
+      "caption": "Die Räume als Karten in der Galerie",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/galerie/galerie.webp",
+      "file": "en/ansichten/galerie/galerie.webp"
+    },
+    {
+      "name": "kalender",
+      "doc": "ansichten/kalender",
+      "caption": "Die Buchungen im Kalender",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/kalender/kalender.webp",
+      "file": "en/ansichten/kalender/kalender.webp"
+    },
+    {
+      "name": "kanban",
+      "doc": "ansichten/kanban",
+      "caption": "Die Anmeldungen als Kanban, gruppiert nach Status",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/kanban/kanban.webp",
+      "file": "en/ansichten/kanban/kanban.webp"
+    },
+    {
+      "name": "karte",
+      "doc": "ansichten/karte",
+      "caption": "Die Räume auf der Karte",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/karte/karte.webp",
+      "file": "en/ansichten/karte/karte.webp"
+    },
+    {
+      "name": "liste",
+      "doc": "ansichten/liste",
+      "caption": "Die Anmeldungen als Liste",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/liste/liste.webp",
+      "file": "en/ansichten/liste/liste.webp"
+    },
+    {
+      "name": "felder-menue",
+      "doc": "ansichten/spalten-verwalten",
+      "caption": "Das Menü Felder zum Ein- und Ausblenden von Spalten",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/spalten-verwalten/felder-menue.webp",
+      "file": "en/ansichten/spalten-verwalten/felder-menue.webp"
+    },
+    {
+      "name": "zeitleiste",
+      "doc": "ansichten/timeline",
+      "caption": "Die Buchungen auf der Zeitleiste",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/timeline/zeitleiste.webp",
+      "file": "en/ansichten/timeline/zeitleiste.webp"
+    },
+    {
+      "name": "ansicht-hinzufuegen",
+      "doc": "ansichten/was-ist-eine-ansicht",
+      "caption": "Das Menü zum Hinzufügen einer Ansicht mit allen Ansichtstypen",
+      "locale": "en",
+      "src": "/screenshots/en/ansichten/was-ist-eine-ansicht/ansicht-hinzufuegen.webp",
+      "file": "en/ansichten/was-ist-eine-ansicht/ansicht-hinzufuegen.webp"
+    },
+    {
+      "name": "ausdruckseditor",
+      "doc": "apptivescript/editor",
+      "caption": "Der Ausdruckseditor mit Vorschlägen",
+      "locale": "en",
+      "src": "/screenshots/en/apptivescript/editor/ausdruckseditor.webp",
+      "file": "en/apptivescript/editor/ausdruckseditor.webp"
+    },
+    {
+      "name": "grid-bereich",
+      "doc": "erste-schritte/oberflaeche",
+      "caption": "Der Grid-Bereich: Seitenleiste, Werkzeugleiste und Tabelle",
+      "locale": "en",
+      "src": "/screenshots/en/erste-schritte/oberflaeche/grid-bereich.webp",
+      "file": "en/erste-schritte/oberflaeche/grid-bereich.webp"
+    },
+    {
+      "name": "grid-werkzeugleiste",
+      "doc": "erste-schritte/oberflaeche",
+      "caption": "Die Werkzeugleiste über der Tabelle",
+      "locale": "en",
+      "src": "/screenshots/en/erste-schritte/oberflaeche/grid-werkzeugleiste.webp",
+      "file": "en/erste-schritte/oberflaeche/grid-werkzeugleiste.webp"
+    },
+    {
+      "name": "space-navigation",
+      "doc": "erste-schritte/oberflaeche",
+      "caption": "Die Seitenleiste innerhalb eines Space",
+      "locale": "en",
+      "src": "/screenshots/en/erste-schritte/oberflaeche/space-navigation.webp",
+      "file": "en/erste-schritte/oberflaeche/space-navigation.webp"
+    },
+    {
+      "name": "schritt-1-space-anlegen",
+      "doc": "erste-schritte/schnellstart",
+      "caption": "Schritt 1: Der Dialog zum Anlegen eines Space",
+      "locale": "en",
+      "src": "/screenshots/en/erste-schritte/schnellstart/schritt-1-space-anlegen.webp",
+      "file": "en/erste-schritte/schnellstart/schritt-1-space-anlegen.webp"
+    },
+    {
+      "name": "schritt-2-grid-mit-feldern",
+      "doc": "erste-schritte/schnellstart",
+      "caption": "Das Grid Anmeldungen mit den Feldern Name, E-Mail, Personen und Status",
+      "locale": "en",
+      "src": "/screenshots/en/erste-schritte/schnellstart/schritt-2-grid-mit-feldern.webp",
+      "file": "en/erste-schritte/schnellstart/schritt-2-grid-mit-feldern.webp"
+    },
+    {
+      "name": "schritt-2-spaltentyp-waehlen",
+      "doc": "erste-schritte/schnellstart",
+      "caption": "Schritt 2: Die Auswahl des Spaltentyps beim Anlegen eines Feldes",
+      "locale": "en",
+      "src": "/screenshots/en/erste-schritte/schnellstart/schritt-2-spaltentyp-waehlen.webp",
+      "file": "en/erste-schritte/schnellstart/schritt-2-spaltentyp-waehlen.webp"
+    },
+    {
+      "name": "ueberblick",
+      "doc": "erste-schritte/was-ist-apptivegrid",
+      "caption": "Die Übersicht eines Space mit seinen Grids, Seiten und Flows",
+      "locale": "en",
+      "src": "/screenshots/en/erste-schritte/was-ist-apptivegrid/ueberblick.webp",
+      "file": "en/erste-schritte/was-ist-apptivegrid/ueberblick.webp"
+    },
+    {
+      "name": "aktionen-auswahl",
+      "doc": "flows/aktionen",
+      "caption": "Die Aktionen in der Schrittauswahl",
+      "locale": "en",
+      "src": "/screenshots/en/flows/aktionen/aktionen-auswahl.webp",
+      "file": "en/flows/aktionen/aktionen-auswahl.webp"
+    },
+    {
+      "name": "durchlaeufe",
+      "doc": "flows/durchlaufhistorie",
+      "caption": "Die Durchlaufhistorie eines Flows",
+      "locale": "en",
+      "src": "/screenshots/en/flows/durchlaufhistorie/durchlaeufe.webp",
+      "file": "en/flows/durchlaufhistorie/durchlaeufe.webp"
+    },
+    {
+      "name": "erster-flow",
+      "doc": "flows/ersten-flow-bauen",
+      "caption": "Der fertige Flow, der eine Anmeldung bestätigt",
+      "locale": "en",
+      "src": "/screenshots/en/flows/ersten-flow-bauen/erster-flow.webp",
+      "file": "en/flows/ersten-flow-bauen/erster-flow.webp"
+    },
+    {
+      "name": "verzweigung",
+      "doc": "flows/router-und-parallel",
+      "caption": "Ein Flow mit einer Verzweigung auf der Zeichenfläche",
+      "locale": "en",
+      "src": "/screenshots/en/flows/router-und-parallel/verzweigung.webp",
+      "file": "en/flows/router-und-parallel/verzweigung.webp"
+    },
+    {
+      "name": "testlauf",
+      "doc": "flows/testen",
+      "caption": "Ein Testlauf mit den Ergebnissen der Schritte",
+      "locale": "en",
+      "src": "/screenshots/en/flows/testen/testlauf.webp",
+      "file": "en/flows/testen/testlauf.webp"
+    },
+    {
+      "name": "ausloeser-waehlen",
+      "doc": "flows/trigger",
+      "caption": "Die Auswahl des Auslösers eines Flows",
+      "locale": "en",
+      "src": "/screenshots/en/flows/trigger/ausloeser-waehlen.webp",
+      "file": "en/flows/trigger/ausloeser-waehlen.webp"
+    },
+    {
+      "name": "flow-editor",
+      "doc": "flows/was-ist-ein-flow",
+      "caption": "Ein Flow im Editor mit Auslöser und Schritten",
+      "locale": "en",
+      "src": "/screenshots/en/flows/was-ist-ein-flow/flow-editor.webp",
+      "file": "en/flows/was-ist-ein-flow/flow-editor.webp"
+    },
+    {
+      "name": "erfolgsseite",
+      "doc": "formulare/erfolgsseite",
+      "caption": "Die Bestätigung nach dem Absenden, wie Ausfüllende sie sehen",
+      "locale": "en",
+      "src": "/screenshots/en/formulare/erfolgsseite/erfolgsseite.webp",
+      "file": "en/formulare/erfolgsseite/erfolgsseite.webp"
+    },
+    {
+      "name": "feld-einstellungen",
+      "doc": "formulare/felder-konfigurieren",
+      "caption": "Die Einstellungen eines Feldes neben der Vorschau",
+      "locale": "en",
+      "src": "/screenshots/en/formulare/felder-konfigurieren/feld-einstellungen.webp",
+      "file": "en/formulare/felder-konfigurieren/feld-einstellungen.webp"
+    },
+    {
+      "name": "formular-editor",
+      "doc": "formulare/formular-erstellen",
+      "caption": "Der Formular-Editor mit den Feldern der Anmeldung",
+      "locale": "en",
+      "src": "/screenshots/en/formulare/formular-erstellen/formular-editor.webp",
+      "file": "en/formulare/formular-erstellen/formular-editor.webp"
+    },
+    {
+      "name": "formular-vorschau",
+      "doc": "formulare/formular-erstellen",
+      "caption": "Das fertige Anmeldeformular, wie Teilnehmende es sehen",
+      "locale": "en",
+      "src": "/screenshots/en/formulare/formular-erstellen/formular-vorschau.webp",
+      "file": "en/formulare/formular-erstellen/formular-vorschau.webp"
+    },
+    {
+      "name": "formular-teilen",
+      "doc": "formulare/formular-teilen",
+      "caption": "Der Dialog zum Teilen eines Formulars",
+      "locale": "en",
+      "src": "/screenshots/en/formulare/formular-teilen/formular-teilen.webp",
+      "file": "en/formulare/formular-teilen/formular-teilen.webp"
+    },
+    {
+      "name": "gestaltung",
+      "doc": "formulare/gestaltung",
+      "caption": "Der Reiter Einstellungen mit Farben, daneben die Vorschau",
+      "locale": "en",
+      "src": "/screenshots/en/formulare/gestaltung/gestaltung.webp",
+      "file": "en/formulare/gestaltung/gestaltung.webp"
+    },
+    {
+      "name": "formularseiten",
+      "doc": "formulare/mehrseitige-formulare",
+      "caption": "Ein Formular mit zwei Formularseiten",
+      "locale": "en",
+      "src": "/screenshots/en/formulare/mehrseitige-formulare/formularseiten.webp",
+      "file": "en/formulare/mehrseitige-formulare/formularseiten.webp"
+    },
+    {
+      "name": "berechnetes-feld",
+      "doc": "grids/berechnete-felder",
+      "caption": "Ein berechnetes Feld mit seinem Ausdruck",
+      "locale": "en",
+      "src": "/screenshots/en/grids/berechnete-felder/berechnetes-feld.webp",
+      "file": "en/grids/berechnete-felder/berechnetes-feld.webp"
+    },
+    {
+      "name": "import-zuordnung",
+      "doc": "grids/csv-import",
+      "caption": "Die Zuordnung der Spalten beim CSV-Import",
+      "locale": "en",
+      "src": "/screenshots/en/grids/csv-import/import-zuordnung.webp",
+      "file": "en/grids/csv-import/import-zuordnung.webp"
+    },
+    {
+      "name": "eintrag-oeffnen",
+      "doc": "grids/eintraege",
+      "caption": "Ein geöffneter Eintrag mit allen Feldern",
+      "locale": "en",
+      "src": "/screenshots/en/grids/eintraege/eintrag-oeffnen.webp",
+      "file": "en/grids/eintraege/eintrag-oeffnen.webp"
+    },
+    {
+      "name": "feld-bearbeiten",
+      "doc": "grids/felder",
+      "caption": "Der Dialog zum Bearbeiten eines Feldes",
+      "locale": "en",
+      "src": "/screenshots/en/grids/felder/feld-bearbeiten.webp",
+      "file": "en/grids/felder/feld-bearbeiten.webp"
+    },
+    {
+      "name": "grid-anlegen",
+      "doc": "grids/grid-anlegen",
+      "caption": "Der Dialog zum Anlegen eines Grids",
+      "locale": "en",
+      "src": "/screenshots/en/grids/grid-anlegen/grid-anlegen.webp",
+      "file": "en/grids/grid-anlegen/grid-anlegen.webp"
+    },
+    {
+      "name": "verknuepfung-waehlen",
+      "doc": "grids/verknuepfungen",
+      "caption": "Die Auswahl eines verknüpften Eintrags",
+      "locale": "en",
+      "src": "/screenshots/en/grids/verknuepfungen/verknuepfung-waehlen.webp",
+      "file": "en/grids/verknuepfungen/verknuepfung-waehlen.webp"
+    },
+    {
+      "name": "verlauf",
+      "doc": "grids/versionsverlauf",
+      "caption": "Der Verlauf eines Eintrags mit seinen Änderungen",
+      "locale": "en",
+      "src": "/screenshots/en/grids/versionsverlauf/verlauf.webp",
+      "file": "en/grids/versionsverlauf/verlauf.webp"
+    },
+    {
+      "name": "zugangsdaten",
+      "doc": "integrationen/api-zugangsdaten",
+      "caption": "Die API-Zugangsdaten im Profil",
+      "locale": "en",
+      "src": "/screenshots/en/integrationen/api-zugangsdaten/zugangsdaten.webp",
+      "file": "en/integrationen/api-zugangsdaten/zugangsdaten.webp"
+    },
+    {
+      "name": "webhooks",
+      "doc": "integrationen/webhooks",
+      "caption": "Einen Webhook für ein Grid anlegen",
+      "locale": "en",
+      "src": "/screenshots/en/integrationen/webhooks/webhooks.webp",
+      "file": "en/integrationen/webhooks/webhooks.webp"
+    },
+    {
+      "name": "auswertung",
+      "doc": "seiten/auswertungen",
+      "caption": "Eine Seite mit Kennzahlen und einem Diagramm",
+      "locale": "en",
+      "src": "/screenshots/en/seiten/auswertungen/auswertung.webp",
+      "file": "en/seiten/auswertungen/auswertung.webp"
+    },
+    {
+      "name": "eingaben",
+      "doc": "seiten/eingabebloecke",
+      "caption": "Eine Seite mit Eingabeblöcken",
+      "locale": "en",
+      "src": "/screenshots/en/seiten/eingabebloecke/eingaben.webp",
+      "file": "en/seiten/eingabebloecke/eingaben.webp"
+    },
+    {
+      "name": "spalten",
+      "doc": "seiten/layout-bloecke",
+      "caption": "Zähler, Summenkarte und Diagramm nebeneinander in einem Spalten-Layout",
+      "locale": "en",
+      "src": "/screenshots/en/seiten/layout-bloecke/spalten.webp",
+      "file": "en/seiten/layout-bloecke/spalten.webp"
+    },
+    {
+      "name": "veroeffentlichen",
+      "doc": "seiten/portal-veroeffentlichen",
+      "caption": "Der Dialog zum Veröffentlichen eines Portals",
+      "locale": "en",
+      "src": "/screenshots/en/seiten/portal-veroeffentlichen/veroeffentlichen.webp",
+      "file": "en/seiten/portal-veroeffentlichen/veroeffentlichen.webp"
+    },
+    {
+      "name": "seiten-editor",
+      "doc": "seiten/seite-erstellen",
+      "caption": "Der Seiten-Editor mit der Blockauswahl",
+      "locale": "en",
+      "src": "/screenshots/en/seiten/seite-erstellen/seiten-editor.webp",
+      "file": "en/seiten/seite-erstellen/seiten-editor.webp"
+    },
+    {
+      "name": "bedingung",
+      "doc": "seiten/sichtbarkeit",
+      "caption": "Die Bedingung für die Sichtbarkeit eines Blocks",
+      "locale": "en",
+      "src": "/screenshots/en/seiten/sichtbarkeit/bedingung.webp",
+      "file": "en/seiten/sichtbarkeit/bedingung.webp"
+    },
+    {
+      "name": "beispielseite",
+      "doc": "seiten/was-sind-seiten",
+      "caption": "Eine Seite mit Text, Kennzahl und eingebetteter Ansicht",
+      "locale": "en",
+      "src": "/screenshots/en/seiten/was-sind-seiten/beispielseite.webp",
+      "file": "en/seiten/was-sind-seiten/beispielseite.webp"
+    },
+    {
+      "name": "space-einstellungen",
+      "doc": "spaces/einstellungen",
+      "caption": "Die Einstellungen eines Space",
+      "locale": "en",
+      "src": "/screenshots/en/spaces/einstellungen/space-einstellungen.webp",
+      "file": "en/spaces/einstellungen/space-einstellungen.webp"
+    },
+    {
+      "name": "space-anlegen",
+      "doc": "spaces/space-anlegen",
+      "caption": "Der Dialog Neuer Space mit seinen Wegen",
+      "locale": "en",
+      "src": "/screenshots/en/spaces/space-anlegen/space-anlegen.webp",
+      "file": "en/spaces/space-anlegen/space-anlegen.webp"
+    },
+    {
+      "name": "symbol-waehlen",
+      "doc": "spaces/symbol-und-farbe",
+      "caption": "Die Auswahl von Symbol und Farbe",
+      "locale": "en",
+      "src": "/screenshots/en/spaces/symbol-und-farbe/symbol-waehlen.webp",
+      "file": "en/spaces/symbol-und-farbe/symbol-waehlen.webp"
+    },
+    {
+      "name": "einladen",
+      "doc": "zusammenarbeit/personen-einladen",
+      "caption": "Personen in einen Space einladen",
+      "locale": "en",
+      "src": "/screenshots/en/zusammenarbeit/personen-einladen/einladen.webp",
+      "file": "en/zusammenarbeit/personen-einladen/einladen.webp"
+    },
+    {
+      "name": "zugriff",
+      "doc": "zusammenarbeit/zugriff-beschraenken",
+      "caption": "Der Dialog Zugriff eines Links mit seinen Optionen",
+      "locale": "en",
+      "src": "/screenshots/en/zusammenarbeit/zugriff-beschraenken/zugriff.webp",
+      "file": "en/zusammenarbeit/zugriff-beschraenken/zugriff.webp"
+    }
+  ]
+}

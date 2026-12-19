@@ -1,0 +1,116 @@
+# ApptiveGrid Dokumentation
+
+> Daten verwalten, Formulare erstellen, Prozesse automatisieren und Portale bauen, ohne Programmierung.
+
+Die Dokumentation der No-Code-Plattform ApptiveGrid, auf Deutsch. Jede Seite gibt es auch auf Englisch: dieselbe Adresse mit /en/ davor. Begriffe in Anführungszeichen und fett gesetzte Beschriftungen zitieren die Oberfläche wörtlich.
+
+## Table of Contents
+
+- [Adressbuch einrichten](https://docs.apptivegrid.de/apptiveteams/adressbuch.md): Ein Firmen-Adressbuch in der App – Kontakte aus einem Grid, mit Suche, Abteilungsfilter und Offline-Kopie.
+- [Aktionen](https://docs.apptivegrid.de/flows/aktionen.md): Alle Aktionen, die ein Flow in ApptiveGrid ausführen kann.
+- [Anmeldung mit Microsoft](https://docs.apptivegrid.de/erste-schritte/anmeldung-mit-microsoft.md): ApptiveGrid in Microsoft Entra als Unternehmensanwendung freigeben — für Nutzer und IT-Administration.
+- [Ansicht teilen](https://docs.apptivegrid.de/ansichten/ansicht-teilen.md): Eine Ansicht über Links teilen, per QR-Code weitergeben, in eine Website einbetten und den Zugriff festlegen.
+- [Ansichten und Auswertungen einbetten](https://docs.apptivegrid.de/seiten/auswertungen.md): Ansichten, Kennzahlen, Diagramme und Eintragslisten auf einer Seite darstellen.
+- [API-Zugangsdaten](https://docs.apptivegrid.de/integrationen/api-zugangsdaten.md): Zugangsdaten für die Programmierschnittstelle erzeugen, weitergeben und widerrufen.
+- [ApptiveScript-Funktionen](https://docs.apptivegrid.de/referenz/apptivescript-funktionen.md): Alle Funktionen der Ausdruckssprache ApptiveScript, nach Werttyp geordnet.
+- [ApptiveTeams — Tipps und Fehlerbehebung](https://docs.apptivegrid.de/apptiveteams/fehlerbehebung.md): Warum Teams, Tabs, Kacheln oder das Branding in der App nicht erscheinen.
+- [Auslöser](https://docs.apptivegrid.de/flows/trigger.md): Die sieben Auslöser eines Flows in ApptiveGrid und wann welcher passt.
+- [Authentifizierung](https://docs.apptivegrid.de/api/authentifizierung.md): API-Schlüssel und Bearer-Token, Rollen und was bei fehlenden Rechten passiert.
+- [Bedingte Sichtbarkeit](https://docs.apptivegrid.de/seiten/sichtbarkeit.md): Blöcke, Tabs und Schritte abhängig von den Eingaben auf der Seite ein- und ausblenden.
+- [Bedingungen bauen](https://docs.apptivegrid.de/apptivescript/bedingungen.md): Vergleiche, UND/ODER und Verzweigungen. Ausdrücke, die einen Wahrheitswert liefern.
+- [Berechnete Felder](https://docs.apptivegrid.de/grids/berechnete-felder.md): Wert übernehmen, Summe berechnen und Formel. Abgeleitete Werte in ApptiveGrid.
+- [Blocktypen](https://docs.apptivegrid.de/referenz/blocktypen.md): Alle Blöcke, die in ApptiveGrid-Seiten zur Verfügung stehen, mit ihren wichtigsten Einstellungen.
+- [Blockübersicht](https://docs.apptivegrid.de/seiten/bloecke.md): Die fünf Blockgruppen in ApptiveGrid-Seiten und wann Sie welchen Block brauchen.
+- [CSV-Export](https://docs.apptivegrid.de/grids/csv-export.md): Daten aus einer Ansicht als CSV-Datei herunterladen.
+- [CSV-Import](https://docs.apptivegrid.de/grids/csv-import.md): Daten aus einer CSV-Datei in ein Grid importieren.
+- [Daten zwischen Schritten](https://docs.apptivegrid.de/flows/daten-zwischen-schritten.md): Ergebnisse vorheriger Schritte in späteren Schritten eines Flows verwenden.
+- [Der Ausdruckseditor](https://docs.apptivegrid.de/apptivescript/editor.md): Werte einfügen, Namen statt IDs, Vorschläge und Beispielergebnis. So unterstützt ApptiveGrid beim Schreiben von Ausdrücken.
+- [Die Oberfläche im Überblick](https://docs.apptivegrid.de/erste-schritte/oberflaeche.md): Aufbau der ApptiveGrid-Oberfläche. Space-Übersicht, Seitenleiste, Kopfleiste, Kontomenü und Hilfe.
+- [Die REST-API im Überblick](https://docs.apptivegrid.de/api/uebersicht.md): Aufbau, Adressen und Grundbegriffe der ApptiveGrid-REST-API.
+- [Dokumente einrichten](https://docs.apptivegrid.de/apptiveteams/dokumente.md): Persönliche Unterlagen und Unternehmensdokumente in der App – mit Suche, Kategorien, Fristen und Kenntnisnahme, wahlweise mit Unterschrift oder je Person zugewiesen.
+- [Durchlaufhistorie](https://docs.apptivegrid.de/flows/durchlaufhistorie.md): Die Läufe eines Flows einsehen, wartende Läufe fortsetzen und Fehler nachvollziehen.
+- [Eingabeblöcke](https://docs.apptivegrid.de/seiten/eingabebloecke.md): Mit Eingabeblöcken Antworten auf einer Seite einsammeln und jede Eingabe passend einstellen.
+- [Einstellungs-Bildschirm ergänzen](https://docs.apptivegrid.de/apptiveteams/einstellungen.md): Eigene Einträge wie Datenschutz oder Impressum über das Grid „settings" hinzufügen.
+- [Einträge](https://docs.apptivegrid.de/api/eintraege.md): Einträge lesen, anlegen, ändern und löschen — und die fünf Layouts der Feldwerte.
+- [Einträge anlegen und bearbeiten](https://docs.apptivegrid.de/grids/eintraege.md): Einträge in einem Grid erfassen, ändern, teilen und drucken.
+- [Einträge löschen](https://docs.apptivegrid.de/grids/eintraege-loeschen.md): Einzelne Einträge und mehrere Einträge auf einmal löschen.
+- [Einträge per Formular bearbeiten](https://docs.apptivegrid.de/formulare/eintraege-bearbeiten.md): Bestehende Einträge über ein Formular ändern lassen, ohne Zugriff auf den Space.
+- [Endpunkt-Referenz](https://docs.apptivegrid.de/api/referenz.md): Alle öffentlichen Endpunkte mit Methode, Berechtigung und Parametern.
+- [Erfolgsseite und Weiterleitung](https://docs.apptivegrid.de/formulare/erfolgsseite.md): Festlegen, was nach dem Absenden eines Formulars passiert.
+- [Ersten Flow bauen](https://docs.apptivegrid.de/flows/ersten-flow-bauen.md): Schritt für Schritt einen Flow anlegen, einrichten, testen und in Betrieb nehmen.
+- [Externe Links im Überblick](https://docs.apptivegrid.de/zusammenarbeit/externe-links.md): Alle Links eines Space an einer Stelle sehen, kopieren, beschränken, umbenennen und löschen.
+- [Fehlerbehandlung](https://docs.apptivegrid.de/api/fehler.md): Statuscodes, die beiden Fehlerformate und was bei welchem Code zu tun ist.
+- [Felder anlegen und ändern](https://docs.apptivegrid.de/grids/felder.md): Felder eines Grids anlegen, umbenennen, im Typ ändern und löschen.
+- [Felder konfigurieren](https://docs.apptivegrid.de/formulare/felder-konfigurieren.md): Formularfelder beschriften, als Pflichtfeld setzen, vorbelegen und verstecken.
+- [Filterbedingungen](https://docs.apptivegrid.de/referenz/filterbedingungen.md): Welche Filterbedingungen bei welchem Spaltentyp zur Verfügung stehen.
+- [Filtern, Sortieren, Gruppieren](https://docs.apptivegrid.de/ansichten/filtern-sortieren-gruppieren.md): Einträge in einer Ansicht filtern, sortieren und gruppieren, temporär für sich selbst oder gespeichert für alle.
+- [Flow per Button aus einem Eintrag starten](https://docs.apptivegrid.de/grids/flow-button.md): Über ein Feld vom Typ „Button“ an jedem Eintrag einen Button anzeigen, der ein Formular oder einen Flow mit Bezug zum Eintrag öffnet.
+- [Flow per Webhook starten](https://docs.apptivegrid.de/flows/webhook-trigger.md): Einen Flow von einem anderen System aus auslösen.
+- [Flow-Schritte](https://docs.apptivegrid.de/referenz/flow-schritte.md): Alle Auslöser, Aktionen, Integrationen und Helfer eines Flows im Überblick.
+- [Flows testen](https://docs.apptivegrid.de/flows/testen.md): Die Testmöglichkeiten im Flow-Editor und wie Sie einen Lauf nachvollziehen.
+- [Formular erstellen](https://docs.apptivegrid.de/formulare/formular-erstellen.md): Ein Formular auf ein Grid anlegen, Felder auswählen, gestalten und teilen.
+- [Formular teilen](https://docs.apptivegrid.de/formulare/formular-teilen.md): Formulare über Links teilen, per QR-Code weitergeben, in die eigene Website einbetten und den Zugriff festlegen.
+- [Galerie](https://docs.apptivegrid.de/ansichten/galerie.md): Einträge als Karten darstellen, auf Wunsch mit Bild.
+- [Gestaltung](https://docs.apptivegrid.de/formulare/gestaltung.md): Farben, Logo, Kopfbild und Texte eines Formulars anpassen.
+- [Glossar](https://docs.apptivegrid.de/referenz/glossar.md): Alle Begriffe aus ApptiveGrid kompakt erklärt.
+- [Grids](https://docs.apptivegrid.de/api/grids.md): Grids lesen und anlegen, Felder verwalten, Ansichten und Formulare, CSV-Export.
+- [Grids verknüpfen](https://docs.apptivegrid.de/grids/verknuepfungen.md): Einträge zwischen Grids verknüpfen und Daten sinnvoll auf mehrere Tabellen verteilen.
+- [Gruppen](https://docs.apptivegrid.de/zusammenarbeit/gruppen.md): Mit Gruppen Ihrer Organisation Einträge zuordnen, Ansichten filtern und Links auf bestimmte Teams beschränken.
+- [Häufige Fehlermeldungen](https://docs.apptivegrid.de/fehlerbehebung/haeufige-fehlermeldungen.md): Fehlermeldungen und Hinweise in ApptiveGrid im Wortlaut, mit Ursache und Lösung.
+- [HTML-Blöcke](https://docs.apptivegrid.de/seiten/html-bloecke.md): Eigenes HTML auf einer Seite einbinden, mit und ohne Formularfelder.
+- [Ich sehe eine Schaltfläche nicht](https://docs.apptivegrid.de/fehlerbehebung/fehlende-schaltflaechen.md): Warum Bedienelemente in ApptiveGrid fehlen oder gesperrt sein können und wie Sie die Ursache finden.
+- [Ihr erstes Grid](https://docs.apptivegrid.de/grids/grid-anlegen.md): Ein Grid anlegen, Einträge erfassen und Felder mit dem passenden Spaltentyp konfigurieren.
+- [In 15 Minuten zur ersten Anwendung](https://docs.apptivegrid.de/erste-schritte/schnellstart.md): Ein durchgehendes Beispiel. Vom leeren Space über Grid, Einträge und Formular bis zur Übersicht für Ihr Team.
+- [Kacheln und Karten](https://docs.apptivegrid.de/apptiveteams/kacheln-und-karten.md): Inhalte für Tabs vom Typ TilesGrid und CardList pflegen — inklusive der Aktionstypen.
+- [Kalender](https://docs.apptivegrid.de/ansichten/kalender.md): Einträge auf einem Kalenderblatt darstellen, verschieben und direkt im Kalender anlegen.
+- [Kanban](https://docs.apptivegrid.de/ansichten/kanban.md): Einträge als Karten in Spalten darstellen, per Ziehen verschieben und je Spalte summieren.
+- [Karte](https://docs.apptivegrid.de/ansichten/karte.md): Einträge als Marker auf einer Landkarte darstellen, mit Eintragsliste daneben.
+- [Konto und Anmeldung](https://docs.apptivegrid.de/erste-schritte/konto-und-anmeldung.md): Konto anlegen, anmelden, Passwort zurücksetzen, Kontoeinstellungen mit Profil, API-Schlüsseln und Tarif, Hilfe und Löschen des Kontos.
+- [Layout-Blöcke](https://docs.apptivegrid.de/seiten/layout-bloecke.md): Blöcke nebeneinander anordnen, in Tabs gliedern und als Schritte führen.
+- [Leerzustand anpassen](https://docs.apptivegrid.de/ansichten/leerzustand.md): Icon, Titel und Untertitel ändern, die eine Ansicht zeigt, solange sie keine Einträge hat.
+- [Liste](https://docs.apptivegrid.de/ansichten/liste.md): Einträge kompakt untereinander darstellen, von Hand ordnen und abhaken.
+- [Marke und Branding](https://docs.apptivegrid.de/zusammenarbeit/marke.md): Logo, Farben, Kontaktdaten und E-Mail-Absender Ihrer Organisation in ApptiveGrid hinterlegen.
+- [Mehrseitige Formulare](https://docs.apptivegrid.de/formulare/mehrseitige-formulare.md): Lange Formulare auf mehrere Seiten aufteilen.
+- [Mehrsprachige Formulare](https://docs.apptivegrid.de/formulare/mehrsprachig.md): Formulartexte in mehreren Sprachen pflegen.
+- [Mit einer Vorlage starten](https://docs.apptivegrid.de/erste-schritte/vorlagen.md): Einen Space aus einer fertigen Vorlage anlegen.
+- [Navigation einrichten](https://docs.apptivegrid.de/spaces/navigation.md): Reihenfolge und Umfang der Seitenleiste eines Space anpassen.
+- [Organisation verwalten](https://docs.apptivegrid.de/zusammenarbeit/organisation.md): Mitglieder, Admins, Anmeldung und Gruppen Ihrer Organisation an einer Stelle verwalten.
+- [Paginierung und Filter](https://docs.apptivegrid.de/api/paginierung-und-filter.md): Seitenweise lesen, filtern und sortieren — Aufbau, Operatoren und Grenzen.
+- [Personen einladen](https://docs.apptivegrid.de/zusammenarbeit/personen-einladen.md): Einen Space mit Kolleginnen und Kollegen teilen, Einladungen verwalten und Zugriff wieder entziehen.
+- [Portal einbetten](https://docs.apptivegrid.de/seiten/portal-einbetten.md): Eine geteilte Seite in die eigene Website einbinden, im Seitenfluss oder als Fenster.
+- [Portal veröffentlichen](https://docs.apptivegrid.de/seiten/portal-veroeffentlichen.md): Eine Seite über Links teilen, per QR-Code weitergeben und festlegen, wer sie öffnen darf.
+- [Push-Nachrichten und Offline](https://docs.apptivegrid.de/apptiveteams/push-und-offline.md): Nachrichten aus einem Flow an das Team oder einzelne Personen schicken – und was die App ohne Verbindung kann.
+- [Rollen](https://docs.apptivegrid.de/zusammenarbeit/rollen.md): Die vier Rollen in einem ApptiveGrid-Space und was sie erlauben.
+- [Schnellstart](https://docs.apptivegrid.de/api/schnellstart.md): In zehn Minuten vom API-Schlüssel zum ersten geschriebenen Eintrag.
+- [Schreibweise](https://docs.apptivegrid.de/apptivescript/schreibweise.md): Punkt, Klammern, Anführungszeichen. Die Regeln für ApptiveScript-Ausdrücke.
+- [Seite erstellen und bearbeiten](https://docs.apptivegrid.de/seiten/seite-erstellen.md): Seiten anlegen, Blöcke einfügen und anordnen, Einstellungen und Vorschau nutzen.
+- [Seiten in Flows](https://docs.apptivegrid.de/flows/seiten-in-flows.md): Seiten als Oberfläche innerhalb eines Flows anzeigen.
+- [Seitenlayout](https://docs.apptivegrid.de/seiten/seitenlayout.md): Breite, Hintergrund, Kopfbild, Icon und Navigation einer Seite festlegen und fertige Seiten sperren.
+- [Sitzplätze](https://docs.apptivegrid.de/zusammenarbeit/sitzplaetze.md): Wie Plätze für Personen mit Bearbeitungsrechten in ApptiveGrid funktionieren und wie Sie mit ihnen haushalten.
+- [Space anlegen](https://docs.apptivegrid.de/spaces/space-anlegen.md): Einen Space erstellen, duplizieren, umbenennen und sinnvoll zuschneiden.
+- [Space löschen](https://docs.apptivegrid.de/spaces/space-loeschen.md): Einen Space löschen oder eine Freigabe verlassen, und was vorher zu prüfen ist.
+- [Space-Einstellungen](https://docs.apptivegrid.de/spaces/einstellungen.md): Name, Key, Icon, Plan, Navigation und weitere Einstellungen eines Space.
+- [Spaces](https://docs.apptivegrid.de/api/spaces.md): Spaces auflisten, anlegen, ändern, freigeben und löschen.
+- [Spalten verwalten](https://docs.apptivegrid.de/ansichten/spalten-verwalten.md): Felder in einer Ansicht ein- und ausblenden, anordnen und sperren, Zeilenhöhe und Spaltenbreite einstellen.
+- [Spaltentypen](https://docs.apptivegrid.de/referenz/spaltentypen.md): Alle Spaltentypen in ApptiveGrid mit Einstellungen, Eingabe und Filterbedingungen.
+- [Speichern und später fortsetzen](https://docs.apptivegrid.de/formulare/speichern-und-fortsetzen.md): Ausfüllenden erlauben, ein Formular zu unterbrechen und später weiterzumachen.
+- [Suche](https://docs.apptivegrid.de/grids/suche.md): Einträge, Grids und Seiten in ApptiveGrid finden, über die Suche und über Filter.
+- [Symbol, Farbe und Kategorie](https://docs.apptivegrid.de/spaces/symbol-und-farbe.md): Spaces mit Icon und Farbe unterscheidbar machen und Farben für das Team speichern.
+- [Tabs einrichten](https://docs.apptivegrid.de/apptiveteams/tabs.md): Die untere Navigationsleiste der App über das Grid „tabs" zusammenstellen.
+- [Team Space einrichten](https://docs.apptivegrid.de/apptiveteams/team-space.md): Space als Team Space kennzeichnen, Keys vergeben und das Branding der App festlegen.
+- [Überblick](https://docs.apptivegrid.de/integrationen/ueberblick.md): Die vier Wege, ApptiveGrid mit anderen Systemen zu verbinden.
+- [Untitled](https://docs.apptivegrid.de/en.md)
+- [Versionsverlauf](https://docs.apptivegrid.de/grids/versionsverlauf.md): Änderungen an einem Eintrag nachvollziehen und frühere Werte wiederherstellen.
+- [Verzweigung, Für jedes Element und Warten](https://docs.apptivegrid.de/flows/router-und-parallel.md): Den Ablauf eines Flows verzweigen, wiederholen und verzögern.
+- [Vorausgefüllte Links](https://docs.apptivegrid.de/formulare/vorausgefuellte-links.md): Formularlinks mit bereits eingetragenen Werten erzeugen und einsetzen.
+- [Was ist ApptiveGrid](https://docs.apptivegrid.de/erste-schritte/was-ist-apptivegrid.md): Die Grundbegriffe von ApptiveGrid — Space, Grid, Eintrag, Feld, Ansicht, Formular, Seite und Flow.
+- [Was ist ApptiveScript](https://docs.apptivegrid.de/apptivescript/was-ist-apptivescript.md): Die Ausdruckssprache von ApptiveGrid. Wo sie vorkommt, was sie leistet und wofür es andere Werkzeuge gibt.
+- [Was ist ApptiveTeams](https://docs.apptivegrid.de/apptiveteams/was-ist-apptiveteams.md): Die Mitarbeiter-App, die vollständig über einen ApptiveGrid-Space konfiguriert wird.
+- [Was ist ein Flow](https://docs.apptivegrid.de/flows/was-ist-ein-flow.md): Automatisierte Abläufe in ApptiveGrid, aufgebaut aus Auslöser, Aktionen und Helfern.
+- [Was ist eine Ansicht](https://docs.apptivegrid.de/ansichten/was-ist-eine-ansicht.md): Ansichten in ApptiveGrid verstehen. Sieben Ansichtstypen zeigen dieselben Daten so, wie die jeweilige Aufgabe es braucht.
+- [Was sind Seiten](https://docs.apptivegrid.de/seiten/was-sind-seiten.md): Seiten in ApptiveGrid sind aus Blöcken zusammengesetzte Oberflächen, die Sie intern nutzen oder per Link teilen.
+- [Webhooks](https://docs.apptivegrid.de/integrationen/webhooks.md): Andere Systeme automatisch über Änderungen in einem Grid informieren.
+- [Werte referenzieren](https://docs.apptivegrid.de/apptivescript/werte-referenzieren.md): Womit ein ApptiveScript-Ausdruck anfängt. Feldwerte, Eingaben einer Seite, Schrittergebnisse und zentrale Werte.
+- [Zeiterfassung einrichten](https://docs.apptivegrid.de/apptiveteams/zeiterfassung.md): Kommen, Pause und Gehen in der App – die Zeiten liegen in einem Grid, auf das die Belegschaft keinen Zugriff braucht.
+- [Zeitleiste](https://docs.apptivegrid.de/ansichten/timeline.md): Verknüpfte Einträge als Balken auf einem Zeitstrahl darstellen, eine Zeile je Raum, Person oder Maschine.
+- [Zugriff auf geteilte Inhalte](https://docs.apptivegrid.de/zusammenarbeit/zugriff-beschraenken.md): Für Formular-, Seiten-, Ansichts- und Flow-Links festlegen, wer sie öffnen darf.
